@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - VisualizeIT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-inter bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="index.html" class="text-2xl font-bold text-indigo-600">VisualizeIT</a>
+                    </div>
+                </div>
+
+                <!-- Navigation Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <div class="relative group">
+                            <button class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">
+                                Simulations
+                                <svg class="inline-block w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
+                            <!-- Dropdown Menu -->
+                            <div class="absolute left-0 mt-2 w-64 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                                <div class="py-1">
+                                    <!-- 1st Year -->
+                                    <div class="relative group/year1">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>1st Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year1:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year1:opacity-100 group-hover/year1:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('1', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('1', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('1', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 2nd Year -->
+                                    <div class="relative group/year2">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-t cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>2nd Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year2:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year2:opacity-100 group-hover/year2:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('2', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('2', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('2', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 3rd Year -->
+                                    <div class="relative group/year3">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-t cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>3rd Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year3:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year3:opacity-100 group-hover/year3:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('3', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('3', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('3', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 4th Year -->
+                                    <div class="relative group/year4">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-t cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>4th Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year4:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year4:opacity-100 group-hover/year4:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('4', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('4', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('4', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Auth Buttons -->
+                <div class="flex items-center space-x-4">
+                    <button id="guestModeBtn" class="bg-gray-100 text-gray-700 px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-200 transition-colors">
+                        Guest Mode
+                    </button>
+                    <button id="googleSignInBtn" class="bg-indigo-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 transition-colors">
+                        Sign in with Google
+                    </button>
+                    <button id="dashboardBtn" class="bg-green-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-green-700 transition-colors hidden">
+                        Dashboard
+                    </button>
+                    <button id="signOutBtn" class="bg-red-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-red-700 transition-colors hidden">
+                        Sign Out
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-16">
+        <!-- Dashboard Header -->
+        <section class="py-12 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                        Welcome to Your Dashboard
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Track your progress, saved simulations, and quiz results
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Content -->
+        <section class="py-12 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Saved Simulations -->
+                    <div class="lg:col-span-2">
+                        <div class="dashboard-card p-6">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                                <span class="text-3xl mr-3">💾</span>
+                                Saved Simulations
+                            </h2>
+                            <div id="savedSimulations" class="space-y-4">
+                                <!-- Saved simulations will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quiz Results -->
+                    <div>
+                        <div class="dashboard-card p-6 mb-6">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                                <span class="text-3xl mr-3">📊</span>
+                                Recent Quiz Results
+                            </h2>
+                            <div id="recentQuizResults" class="space-y-4">
+                                <!-- Recent quiz results will be loaded here -->
+                            </div>
+                        </div>
+
+                        <!-- Quick Stats -->
+                        <div class="dashboard-card p-6">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                                <span class="text-3xl mr-3">📈</span>
+                                Quick Stats
+                            </h2>
+                            <div id="quickStats" class="space-y-4">
+                                <!-- Quick stats will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="mt-8">
+                    <div class="dashboard-card p-6">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                            <span class="text-3xl mr-3">🕒</span>
+                            Recent Activity
+                        </h2>
+                        <div id="recentActivity" class="space-y-4">
+                            <!-- Recent activity will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 VisualizeIT. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Dashboard functionality
+        function loadDashboard() {
+            const currentUser = getCurrentUser();
+            
+            if (!currentUser) {
+                window.location.href = 'index.html';
+                return;
+            }
+
+            loadSavedSimulations();
+            loadRecentQuizResults();
+            loadQuickStats();
+            loadRecentActivity();
+        }
+
+        function loadSavedSimulations() {
+            const savedSimulations = getSavedSimulations();
+            const container = document.getElementById('savedSimulations');
+            
+            if (savedSimulations.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-8 text-gray-500">
+                        <div class="text-4xl mb-4">📚</div>
+                        <p>No saved simulations yet</p>
+                        <p class="text-sm">Start exploring simulations to save them here</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = savedSimulations.map(sim => `
+                <div class="border border-gray-200 rounded-lg p-4 hover:bg-gray-50 transition-colors">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-semibold text-gray-900">${sim.topic}</h3>
+                            <p class="text-sm text-gray-600">${sim.subject}</p>
+                            <p class="text-xs text-gray-500">Saved on ${new Date(sim.savedAt).toLocaleDateString()}</p>
+                        </div>
+                        <button onclick="openSimulation('${sim.subject}', '${sim.topic}')" 
+                                class="text-indigo-600 hover:text-indigo-800 text-sm font-medium">
+                            Open
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function loadRecentQuizResults() {
+            const quizResults = getQuizResults();
+            const container = document.getElementById('recentQuizResults');
+            
+            if (quizResults.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-4 text-gray-500">
+                        <div class="text-2xl mb-2">📝</div>
+                        <p class="text-sm">No quiz results yet</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const recentResults = quizResults.slice(-5).reverse();
+            container.innerHTML = recentResults.map(result => `
+                <div class="border border-gray-200 rounded-lg p-3">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="font-medium text-sm">${result.topic}</p>
+                            <p class="text-xs text-gray-600">${result.subject}</p>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-lg font-bold ${result.percentage >= 80 ? 'text-green-600' : result.percentage >= 60 ? 'text-yellow-600' : 'text-red-600'}">
+                                ${result.percentage}%
+                            </span>
+                            <p class="text-xs text-gray-500">${result.score}/${result.totalQuestions}</p>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function loadQuickStats() {
+            const quizResults = getQuizResults();
+            const savedSimulations = getSavedSimulations();
+            
+            const totalQuizzes = quizResults.length;
+            const averageScore = quizResults.length > 0 
+                ? Math.round(quizResults.reduce((sum, r) => sum + r.percentage, 0) / quizResults.length)
+                : 0;
+            const totalSaved = savedSimulations.length;
+            
+            const container = document.getElementById('quickStats');
+            container.innerHTML = `
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-indigo-600 mb-1">${totalQuizzes}</div>
+                    <p class="text-sm text-gray-600">Quizzes Taken</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-green-600 mb-1">${averageScore}%</div>
+                    <p class="text-sm text-gray-600">Average Score</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-purple-600 mb-1">${totalSaved}</div>
+                    <p class="text-sm text-gray-600">Saved Simulations</p>
+                </div>
+            `;
+        }
+
+        function loadRecentActivity() {
+            const quizResults = getQuizResults();
+            const savedSimulations = getSavedSimulations();
+            
+            // Combine and sort activities
+            const activities = [
+                ...quizResults.map(r => ({
+                    type: 'quiz',
+                    title: `Completed quiz: ${r.topic}`,
+                    subtitle: `${r.subject} - ${r.percentage}%`,
+                    time: r.completedAt,
+                    icon: '📝'
+                })),
+                ...savedSimulations.map(s => ({
+                    type: 'simulation',
+                    title: `Saved simulation: ${s.topic}`,
+                    subtitle: s.subject,
+                    time: s.savedAt,
+                    icon: '💾'
+                }))
+            ].sort((a, b) => new Date(b.time) - new Date(a.time)).slice(0, 10);
+            
+            const container = document.getElementById('recentActivity');
+            
+            if (activities.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-8 text-gray-500">
+                        <div class="text-4xl mb-4">🕒</div>
+                        <p>No recent activity</p>
+                        <p class="text-sm">Start using the platform to see your activity here</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = activities.map(activity => `
+                <div class="flex items-center space-x-4 p-3 border border-gray-200 rounded-lg">
+                    <div class="text-2xl">${activity.icon}</div>
+                    <div class="flex-1">
+                        <p class="font-medium text-sm text-gray-900">${activity.title}</p>
+                        <p class="text-xs text-gray-600">${activity.subtitle}</p>
+                    </div>
+                    <div class="text-xs text-gray-500">
+                        ${new Date(activity.time).toLocaleDateString()}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openSimulation(subject, topic) {
+            // Navigate to simulation page
+            sessionStorage.setItem('currentTopic', JSON.stringify({
+                subjectId: subject.toLowerCase().replace(/\s+/g, '-'),
+                subjectName: subject,
+                id: topic.toLowerCase().replace(/\s+/g, '-'),
+                name: topic
+            }));
+            window.location.href = 'simulation.html';
+        }
+
+        // Initialize dashboard when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            loadDashboard();
+        });
+    </script>
+</body>
+</html>

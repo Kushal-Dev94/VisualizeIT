@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - VisualizeIT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-inter min-h-screen bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="index.html" class="text-2xl font-bold text-gray-900">
+                            VisualizeIT
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="index.html" class="text-gray-500 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <div class="relative group">
+                            <button class="text-gray-500 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium flex items-center">
+                                Simulations
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
+                            <!-- Dropdown Menu -->
+                            <div class="absolute left-0 mt-2 w-64 bg-white rounded-lg shadow-lg border border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                                <div class="py-1">
+                                    <a href="simulations.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">All Simulations</a>
+                                    <div class="border-t border-gray-100"></div>
+                                    <div class="px-4 py-2 text-xs font-semibold text-gray-500 uppercase tracking-wider">By Year</div>
+                                    <a href="simulations.html?year=1" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">1st Year</a>
+                                    <a href="simulations.html?year=2" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">2nd Year</a>
+                                    <a href="simulations.html?year=3" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">3rd Year</a>
+                                    <a href="simulations.html?year=4" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">4th Year</a>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="about.html" class="text-gray-900 px-3 py-2 rounded-md text-sm font-medium">About</a>
+                    </div>
+                </div>
+
+                <!-- Auth Buttons -->
+                <div class="flex items-center space-x-4">
+                    <button id="guestModeBtn" class="bg-gray-100 text-gray-700 px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-200">
+                        Guest Mode
+                    </button>
+                    <button id="googleSignInBtn" class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-700">
+                        Sign in with Google
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="py-8">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Hero Section -->
+            <div class="text-center mb-16">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    About VisualizeIT
+                </h1>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Revolutionizing engineering education through interactive simulations and visual learning experiences.
+                </p>
+            </div>
+
+            <!-- Mission Section -->
+            <section class="mb-16">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Our Mission</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        VisualizeIT aims to make complex engineering concepts accessible and engaging through interactive simulations, 
+                        visual demonstrations, and hands-on learning experiences. We believe that seeing concepts in action 
+                        helps students understand and retain knowledge more effectively than traditional textbook learning.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                        <div class="text-center">
+                            <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-2xl">🎯</span>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Interactive Learning</h3>
+                            <p class="text-gray-600">Engage with hands-on simulations that make complex concepts easy to understand.</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-2xl">📚</span>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Syllabus Aligned</h3>
+                            <p class="text-gray-600">Content designed specifically for engineering curriculum requirements.</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-2xl">📱</span>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Mobile Friendly</h3>
+                            <p class="text-gray-600">Learn anywhere, anytime with our responsive design.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-8 text-center">What We Offer</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Interactive Simulations</h3>
+                        <p class="text-gray-600 mb-4">
+                            Experience complex engineering concepts through interactive simulations that allow you to 
+                            manipulate parameters and see real-time results.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li>• Logic Gates Lab</li>
+                            <li>• Data Structure Visualizations</li>
+                            <li>• Algorithm Animations</li>
+                            <li>• Circuit Simulators</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Comprehensive Quizzes</h3>
+                        <p class="text-gray-600 mb-4">
+                            Test your understanding with interactive quizzes that provide immediate feedback 
+                            and help reinforce learning.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li>• Multiple Choice Questions</li>
+                            <li>• Immediate Feedback</li>
+                            <li>• Progress Tracking</li>
+                            <li>• Detailed Explanations</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Year-wise Organization</h3>
+                        <p class="text-gray-600 mb-4">
+                            Content organized by academic years and engineering branches to match your curriculum 
+                            and learning progression.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li>• 1st to 4th Year Content</li>
+                            <li>• Computer Engineering</li>
+                            <li>• IT Engineering</li>
+                            <li>• AIDS Engineering</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-lg p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Modern Technology</h3>
+                        <p class="text-gray-600 mb-4">
+                            Built with modern web technologies to provide smooth, responsive, and engaging 
+                            learning experiences.
+                        </p>
+                        <ul class="text-gray-600 space-y-2">
+                            <li>• Responsive Design</li>
+                            <li>• Fast Loading</li>
+                            <li>• Cross-platform Compatibility</li>
+                            <li>• Regular Updates</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team Section -->
+            <section class="mb-16">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-8 text-center">Our Team</h2>
+                    <div class="text-center">
+                        <p class="text-lg text-gray-600 mb-6">
+                            VisualizeIT is developed by a passionate team of educators, engineers, and developers 
+                            who believe in the power of visual learning.
+                        </p>
+                        <div class="bg-gray-50 rounded-lg p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Coming Soon</h3>
+                            <p class="text-gray-600">
+                                We're working on expanding our team and will be sharing more information about our 
+                                contributors soon. If you're interested in joining our mission, please get in touch!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="mb-16">
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Get in Touch</h2>
+                    <div class="text-center">
+                        <p class="text-lg text-gray-600 mb-6">
+                            Have questions, suggestions, or want to contribute? We'd love to hear from you!
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="mailto:contact@visualizeit.edu" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700">
+                                Contact Us
+                            </a>
+                            <a href="https://github.com/visualizeit" class="border-2 border-gray-300 text-gray-700 px-8 py-3 rounded-lg font-semibold hover:bg-gray-50">
+                                View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 VisualizeIT. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

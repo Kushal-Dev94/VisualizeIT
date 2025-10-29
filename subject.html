@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subject - VisualizeIT</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-inter bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="index.html" class="text-2xl font-bold text-indigo-600">VisualizeIT</a>
+                    </div>
+                </div>
+
+                <!-- Navigation Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <div class="relative group">
+                            <button class="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">
+                                Simulations
+                                <svg class="inline-block w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
+                            <!-- Dropdown Menu -->
+                            <div class="absolute left-0 mt-2 w-64 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                                <div class="py-1">
+                                    <!-- 1st Year -->
+                                    <div class="relative group/year1">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>1st Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year1:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year1:opacity-100 group-hover/year1:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('1', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('1', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('1', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 2nd Year -->
+                                    <div class="relative group/year2">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-t cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>2nd Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year2:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year2:opacity-100 group-hover/year2:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('2', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('2', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('2', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 3rd Year -->
+                                    <div class="relative group/year3">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-t cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>3rd Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year3:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year3:opacity-100 group-hover/year3:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('3', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('3', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('3', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 4th Year -->
+                                    <div class="relative group/year4">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-t cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>4th Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year4:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year4:opacity-100 group-hover/year4:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('4', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('4', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('4', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Auth Buttons -->
+                <div class="flex items-center space-x-4">
+                    <button id="guestModeBtn" class="bg-gray-100 text-gray-700 px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-200 transition-colors">
+                        Guest Mode
+                    </button>
+                    <button id="googleSignInBtn" class="bg-indigo-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700 transition-colors">
+                        Sign in with Google
+                    </button>
+                    <button id="dashboardBtn" class="bg-green-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-green-700 transition-colors hidden">
+                        Dashboard
+                    </button>
+                    <button id="signOutBtn" class="bg-red-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-red-700 transition-colors hidden">
+                        Sign Out
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-16">
+        <!-- Subject Header -->
+        <section class="py-12 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="subject-header">
+                    <!-- Content will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Topics Grid -->
+        <section class="py-12 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div id="topicsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Topics will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 VisualizeIT. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

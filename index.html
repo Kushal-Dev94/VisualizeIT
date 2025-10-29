@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisualizeIT - Interactive Engineering Simulations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-inter min-h-screen">
+    <!-- Retro Wave Background -->
+    <div class="retro-grid-bg fixed inset-0 w-full h-full z-0">
+        <div class="floating-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </div>
+    
+    <!-- Content Overlay -->
+    <div class="content-overlay">
+    <!-- Navigation -->
+    <nav class="bg-black/80 backdrop-blur-md shadow-2xl border-b border-cyan-500/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-cyan-400 neon-text">
+                            VisualizeIT
+                        </h1>
+                    </div>
+                </div>
+
+                <!-- Navigation Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="index.html" class="text-cyan-300 hover:text-cyan-100 px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <div class="relative group">
+                            <button class="text-cyan-300 hover:text-cyan-100 px-3 py-2 rounded-md text-sm font-medium flex items-center">
+                                Simulations
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </button>
+                            <!-- Dropdown Menu -->
+                            <div class="absolute left-0 mt-2 w-80 bg-white rounded-lg shadow-lg border border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                                <div class="py-1">
+                                    <a href="simulations.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">All Simulations</a>
+                                    <div class="border-t border-gray-100"></div>
+                                    
+                                    <!-- 1st Year -->
+                                    <div class="relative group/year1">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-gray-100 cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>1st Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year1:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year1:opacity-100 group-hover/year1:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('1', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('1', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('1', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 2nd Year -->
+                                    <div class="relative group/year2">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-gray-100 cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>2nd Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year2:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year2:opacity-100 group-hover/year2:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('2', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('2', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('2', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 3rd Year -->
+                                    <div class="relative group/year3">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-gray-100 cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>3rd Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year3:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year3:opacity-100 group-hover/year3:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('3', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('3', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('3', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- 4th Year -->
+                                    <div class="relative group/year4">
+                                        <div class="px-4 py-2 text-sm font-medium text-gray-900 border-b border-gray-100 cursor-pointer flex items-center justify-between hover:bg-gray-50">
+                                            <span>4th Year</span>
+                                            <svg class="w-4 h-4 transition-transform group-hover/year4:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4 space-y-1 opacity-0 max-h-0 overflow-hidden group-hover/year4:opacity-100 group-hover/year4:max-h-96 transition-all duration-300">
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('4', 'computer')">Computer Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('4', 'it')">IT Engineering</div>
+                                            <div class="px-4 py-2 text-sm text-gray-600 hover:bg-gray-100 cursor-pointer" onclick="navigateToYear('4', 'aids')">AIDS Engineering</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="about.html" class="text-cyan-300 hover:text-cyan-100 px-3 py-2 rounded-md text-sm font-medium">About</a>
+                    </div>
+                </div>
+
+                <!-- Auth Buttons -->
+                <div class="flex items-center space-x-4">
+                    <!-- User Profile (shown when signed in) -->
+                    <div id="userProfile" class="hidden flex items-center space-x-3">
+                        <img id="userAvatar" src="" alt="User Avatar" class="w-8 h-8 rounded-full border-2 border-blue-400">
+                        <span id="userName" class="text-gray-700 text-sm font-medium"></span>
+                    </div>
+                    
+                    <button id="guestModeBtn" class="bg-gray-100 text-gray-700 px-4 py-2 rounded-md text-sm font-medium hover:bg-gray-200">
+                        Guest Mode
+                    </button>
+                    <button id="googleSignInBtn" class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-700">
+                        Sign in with Google
+                    </button>
+                    <button id="dashboardBtn" class="bg-green-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-green-700 hidden">
+                        Dashboard
+                    </button>
+                    <button id="signOutBtn" class="bg-red-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-red-700 hidden">
+                        Sign Out
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="py-20 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 text-cyan-400 neon-text">
+                    Simplifying Engineering through Visual Simulations
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-cyan-200">
+                    Interactive Quizzes and Engaging Learning Experiences
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="simulations.html" class="bg-gradient-to-r from-cyan-500 to-blue-500 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:from-cyan-600 hover:to-blue-600 text-center shadow-lg hover:shadow-cyan-500/25 transition-all duration-300">
+                        Explore Simulations
+                    </a>
+                    <a href="about.html" class="border-2 border-cyan-400 text-cyan-300 px-8 py-3 rounded-lg text-lg font-semibold hover:bg-cyan-400 hover:text-black text-center transition-all duration-300">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subject Tiles Section -->
+        <section class="py-16 bg-black/50 backdrop-blur-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-cyan-400 mb-4">
+                        2nd Year IT Engineering
+                    </h2>
+                    <p class="text-lg text-cyan-200">
+                        Choose a subject to explore interactive simulations and quizzes
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    <!-- Data Structures -->
+                    <div class="bg-white rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow cursor-pointer" onclick="navigateToSubject('data-structures')">
+                        <div class="text-4xl mb-4">📊</div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Data Structures</h3>
+                        <p class="text-gray-600 text-sm">Arrays, Linked Lists, Trees, Graphs</p>
+                    </div>
+
+                    <!-- Digital Logic -->
+                    <div class="bg-white rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow cursor-pointer" onclick="window.location.href = 'digital-logic-simulation.html'">
+                        <div class="text-4xl mb-4">🔧</div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Digital Logic & Computer Organization</h3>
+                        <p class="text-gray-600 text-sm">Logic Gates, CPU Architecture</p>
+                    </div>
+
+                    <!-- Discrete Mathematics -->
+                    <div class="bg-white rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow cursor-pointer" onclick="navigateToSubject('discrete-math')">
+                        <div class="text-4xl mb-4">🔢</div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Discrete Mathematics</h3>
+                        <p class="text-gray-600 text-sm">Sets, Relations, Functions, Graphs</p>
+                    </div>
+
+                    <!-- Operating Systems -->
+                    <div class="bg-white rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow cursor-pointer" onclick="navigateToSubject('operating-systems')">
+                        <div class="text-4xl mb-4">💻</div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Operating Systems</h3>
+                        <p class="text-gray-600 text-sm">Processes, Memory, File Systems</p>
+                    </div>
+
+                    <!-- Database Management -->
+                    <div class="bg-white rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow cursor-pointer" onclick="navigateToSubject('database-management')">
+                        <div class="text-4xl mb-4">🗄️</div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Database Management Systems</h3>
+                        <p class="text-gray-600 text-sm">SQL, Normalization, Transactions</p>
+                    </div>
+
+                    <!-- Computer Graphics -->
+                    <div class="bg-white rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow cursor-pointer" onclick="navigateToSubject('computer-graphics')">
+                        <div class="text-4xl mb-4">🎨</div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Computer Graphics</h3>
+                        <p class="text-gray-600 text-sm">2D/3D Graphics, Rendering</p>
+                    </div>
+
+                    <!-- Artificial Intelligence -->
+                    <div class="bg-white rounded-lg p-6 shadow-md hover:shadow-lg transition-shadow cursor-pointer" onclick="navigateToSubject('artificial-intelligence')">
+                        <div class="text-4xl mb-4">🤖</div>
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">Artificial Intelligence</h3>
+                        <p class="text-gray-600 text-sm">Machine Learning, Neural Networks</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="py-16 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                        Why Choose VisualizeIT?
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">🎯</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Interactive Learning</h3>
+                        <p class="text-gray-600">Engage with hands-on simulations that make complex concepts easy to understand.</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">📚</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Syllabus Aligned</h3>
+                        <p class="text-gray-600">Content designed specifically for engineering curriculum requirements.</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">📱</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Mobile Friendly</h3>
+                        <p class="text-gray-600">Learn anywhere, anytime with our responsive design.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 VisualizeIT. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
